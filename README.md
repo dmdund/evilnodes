@@ -63,13 +63,13 @@ To generate sample data for testing, you can use the `log_generator.py` script l
    - **source:** The starting point of a relationship.
    - **destination:** The endpoint of a relationship.
    - **action:** The nature of the relationship.
-   - ![image](https://github.com/user-attachments/assets/951064d7-15f9-49d3-ad90-f6cae0c1a33a)
+   - ![image](https://github.com/user-attachments/assets/b79e5db4-d551-469d-9e0d-2ff9bb4471a8)
 
 3. **Explore the Graph:**
    - Click on any node to view its direct connections.
    - Toggle the **BFS switch** to explore deeper relationships.
-   - ![image](https://github.com/user-attachments/assets/e3b97356-449f-4a92-b84c-b31ef7f1bb82)
-   - ![image](https://github.com/user-attachments/assets/43e62744-760e-4583-8cb0-9f9cb076d321)
+   - ![image](https://github.com/user-attachments/assets/e2404227-e7b3-4353-bcd5-028aad090d23)
+   - ![image](https://github.com/user-attachments/assets/67bfda74-f82c-4168-a943-dcda24a44a00)
 
 4. **Analyze Results:**
    Use the visual representation to trace relationships.
