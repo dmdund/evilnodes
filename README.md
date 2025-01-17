@@ -19,6 +19,11 @@ This project was inspired by the challenge of visualizing complex relationships 
   - **Closed Neighborhood:** Identifies all nodes directly connected to a selected node.
   - **Breadth-First Search (BFS):** Traverses from a root node to all its connected nodes, both direct and indirect.
 
+
+## **Generating Sample Data**
+
+To generate sample data for testing, you can use the `log_generator.py` script located in the `sample_files` directory. This script allows you to create a CSV file with random log entries.
+
 ## **How It Works**
 
 1. **Input Data:**
@@ -66,6 +71,7 @@ This project was inspired by the challenge of visualizing complex relationships 
 
 4. **Analyze Results:**
    Use the visual representation to trace relationships.
+
 
 ### **Contributions**
 Contributions, bug reports, and feature requests are welcome. Please submit them via the [GitHub issues page](#).
