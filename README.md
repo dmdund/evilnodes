@@ -6,6 +6,8 @@
 
 This project was inspired by the challenge of visualizing complex relationships between interdependent data points. A classic example involves a compromised identity with privileged access. After gaining initial access, threat actors often establish persistence by creating additional accounts and impersonating legitimate users to access applications. While identifying a single compromised identity is straightforward, tracing the cascading relationships and downstream dependencies is significantly more challenging. **Evil Nodes** tackles this problem by visualizing these relationships using graph theory.
 
+[**Demo**](https://evilnodes.com/)
+
 ## **Key Features**
 
 - **Graph-Based Relationship Analysis:**
